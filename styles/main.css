@@ -1,0 +1,45 @@
+/* Navigation styles */
+nav ul {
+  background-color: #d6ff0b;
+  list-style-type: none;
+  padding: 10px;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+nav li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+nav li a:hover {
+  color: #e943ff;
+}
+
+/* Table styles */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table th, table td {
+  border: 1px solid #de2782;
+  padding: 8px;
+  text-align: left;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #3271cf;
+}
+
+/* Bordered image */
+.bordered-image {
+  border: 3px solid #f03636;
+  padding: 5px;
+}
+
+
